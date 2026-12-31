@@ -28,7 +28,7 @@
     "@types/mustache": "4.2.6",
     "@types/node": "24.19.2",
     "cpy-cli": "7.0.0",
-    "rimraf": "6.1.4",
+    "rimraf": "6.1.7",
     "typescript": "7.0.2"
   },
   "imports": {
